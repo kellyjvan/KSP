@@ -147,8 +147,11 @@
 
 <div class="container">
   <div class="section">
-    <h2>2026-2027 memberships now available</h2>
-    <p>
+    <h2>2026-2027 annual memberships are closed. Check back in January for a half year membership</h2>
+    <p>Annual membership sales have closed for the 2026-2027 season. Non-members can still access the park for a day use fee.
+      Check back in January for a half year membership, available for 30$.
+    </p>
+    <!-- <p>
       Become a member to gain access to the park year round without having to pay day use fees each time you visit. A membership
       covers you, your spouse and any children under 18. We are closed only two days a year (Christmas and Thanksgiving).
       Our membership year runs June 1 - May 31.
@@ -160,10 +163,10 @@
     </p>
     <p> If possible, please use the online payment option, it's the fastest turnaround for processing. Or, if you prefer to buy through
       a member organization, contact them directly.
-    </p>
+    </p> -->
   </div>
 
-  <div class="section grid">
+  <!-- <div class="section grid">
     <div class="card signup-card">
       <h3>Pay Online</h3>
       <p>Pay with a card</p>
@@ -182,7 +185,7 @@
       <p>Or bring the form and payment to the park kiosk. Payment methods are checks or cash.</p>
       <a href="/docs/KSP_annual_membership_2026_2027.pdf" download>Download Form (PDF)</a>
     </div>
-  </div>
+  </div> -->
 
 </div>
 
