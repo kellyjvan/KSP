@@ -323,9 +323,9 @@
     <p>
       Located off Hwy 66 about 8 miles west of Keno, Oregon, we're dedicated to offering outdoor recreation for the whole family. We are open to the public. Closed only Thanksgiving Day and Christmas Day!
     </p>
-    <p>
+    <!-- <p>
       Memberships are on sale now! Head on over to <a href="/membership" data-sveltekit-reload>memberships</a>.
-    </p>
+    </p> -->
     <p>
       Interested in being a camp host? Reach out to us using our contact form <a href="/contact">here</a>.
     </p>
